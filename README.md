@@ -3,7 +3,7 @@
 FilePilot is a Windows-first, locally-run open-source tool for automatic file management and processing. Built with **Tauri 2 + Rust + React + TypeScript + SQLite**, it tracks and controls file organization, image/audio/video processing, and duplicate file detection, with safe recovery support.
 > This is a functional development build. It already supports real file sorting, directory monitoring, and duplicate file cleanup workflows, but it is not yet a stable release. The custom rule editor and media processing engine are not integrated yet.
 
-![FilePilot UI](./screenshots/666.png)
+![FilePilot UI](./screenshots/777.png)
 ## Download & Usage
 Go to the **Releases** page of this repository to get the latest version. The standard installer and portable build provide identical features; you only need one of them.
 - **Standard installer**: Recommended for most users. It adds a Start Menu entry, uninstall entry, and supports in-place upgrades.
