@@ -1,0 +1,17 @@
+{
+  "name": "filepilot",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["apps/desktop", "apps/desktop/frontend"],
+  "scripts": {
+    "dev": "npm run dev --workspace @filepilot/desktop",
+    "dev:web": "npm run dev --workspace @filepilot/desktop-frontend",
+    "build": "npm run build --workspace @filepilot/desktop-frontend",
+    "build:desktop": "npm run build --workspace @filepilot/desktop",
+    "build:installer": "npm run build:installer --workspace @filepilot/desktop",
+    "typecheck": "npm run typecheck --workspace @filepilot/desktop-frontend",
+    "test": "cargo test --workspace",
+    "check": "cargo fmt --all --check && cargo clippy --workspace --all-targets -- -D warnings"
+  },
+  "engines": { "node": ">=20.19.0" }
+}

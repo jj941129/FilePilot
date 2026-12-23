@@ -1,0 +1,38 @@
+[workspace]
+members = ["apps/desktop/src-tauri", "crates/*"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77.2"
+license = "MIT"
+
+[workspace.dependencies]
+filepilot-core = { path = "crates/core" }
+filepilot-duplicate-detector = { path = "crates/duplicate_detector" }
+filepilot-file-intake = { path = "crates/file_intake" }
+filepilot-file-system = { path = "crates/file_system" }
+filepilot-history = { path = "crates/history" }
+filepilot-logging = { path = "crates/logging" }
+filepilot-organizer = { path = "crates/organizer" }
+filepilot-safe-file-ops = { path = "crates/safe_file_ops" }
+filepilot-storage = { path = "crates/storage" }
+filepilot-task-engine = { path = "crates/task_engine" }
+rusqlite = { version = "0.32", features = ["bundled"] }
+sha2 = "0.11"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = "2"
+tauri-build = "2"
+thiserror = "2"
+time = { version = "0.3", features = ["formatting"] }
+log = { version = "0.4", features = ["std"] }
+tempfile = "3"
+uuid = { version = "1", features = ["v4", "serde"] }
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_Security", "Win32_Storage_FileSystem", "Win32_System_Com", "Win32_System_Registry", "Win32_System_WindowsProgramming", "Win32_UI_Shell"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
